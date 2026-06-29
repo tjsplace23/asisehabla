@@ -1,0 +1,448 @@
+/* ============================================
+   ASÍ SE HABLA — DARK PURPLE THEME
+   WordPress Additional CSS
+   asisehabla.online
+   ============================================ */
+
+/* ── GLOBAL DARK BACKGROUND ── */
+html, body {
+  background: #0A0A0F !important;
+  color: #E8E6FF !important;
+}
+
+/* Main content wrappers */
+.site-main, main, #main, #content,
+.content-area, .entry-content, .page-content,
+.site-content, #page, .wp-site-blocks,
+.is-layout-flow {
+  background: #0A0A0F !important;
+  color: #E8E6FF !important;
+}
+
+/* ── HEADINGS ── */
+h1, h2, h3, h4, h5, h6 {
+  color: #E8E6FF !important;
+}
+
+/* ── NAVIGATION ── */
+.site-header,
+header,
+#masthead {
+  background: #0D0D18 !important;
+  border-bottom: 1px solid rgba(139,92,246,0.25) !important;
+}
+
+.site-title a, .site-title {
+  color: #A78BFA !important;
+}
+
+.main-navigation a,
+nav a {
+  color: #A8A4CC !important;
+  text-decoration: none !important;
+}
+
+.main-navigation a:hover,
+nav a:hover {
+  color: #A78BFA !important;
+}
+
+/* ── FOOTER ── */
+.site-footer, footer {
+  background: #060608 !important;
+  border-top: 1px solid rgba(124,58,246,0.2) !important;
+  color: #A8A4CC !important;
+}
+
+.site-footer a, footer a {
+  color: #A8A4CC !important;
+}
+
+.site-footer a:hover, footer a:hover {
+  color: #A78BFA !important;
+}
+
+/* ── BUTTONS ── */
+.wp-block-button__link,
+.woocommerce #respond input#submit,
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+button, input[type="submit"] {
+  background: linear-gradient(135deg, #7C3AED, #4F46E5) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50px !important;
+  font-weight: 700 !important;
+  padding: 10px 24px !important;
+  transition: opacity 0.2s !important;
+}
+
+button:hover, input[type="submit"]:hover {
+  opacity: 0.85 !important;
+}
+
+/* ── FORM INPUTS ── */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="tel"],
+input[type="search"],
+select, textarea {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.3) !important;
+  border-radius: 8px !important;
+  color: #E8E6FF !important;
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #7C3AED !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(124,58,237,0.15) !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #A8A4CC !important;
+}
+
+/* ── LINKS ── */
+a { color: #A78BFA !important; }
+a:hover { color: #C4B5FD !important; }
+
+/* ── CARDS & CONTAINERS ── */
+.wp-block-group,
+.wp-block-column,
+.entry-summary,
+.post,
+article {
+  background: transparent !important;
+  color: #E8E6FF !important;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #0A0A0F; }
+::-webkit-scrollbar-thumb { background: rgba(124,58,237,0.4); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #7C3AED; }
+
+/* ============================================
+   MASTERIYO LMS — DARK PURPLE OVERRIDE
+   ============================================ */
+
+/* All Masteriyo components */
+[class*="masteriyo"],
+[class*="masteriyo"] * {
+  font-family: 'Nunito', sans-serif !important;
+}
+
+/* Course cards */
+[class*="masteriyo-col"],
+[class*="masteriyo-course"],
+[class*="masteriyo--card"],
+[class*="masteriyo-card"] {
+  background-color: rgba(124,58,237,0.06) !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+  border-radius: 20px !important;
+  color: #E8E6FF !important;
+  transition: border-color 0.3s, transform 0.3s !important;
+}
+
+/* Course card hover */
+[class*="masteriyo-col"]:hover,
+[class*="masteriyo-course-card"]:hover {
+  border-color: rgba(124,58,237,0.5) !important;
+  transform: translateY(-4px) !important;
+}
+
+/* Course thumbnails */
+[class*="masteriyo"][class*="img"],
+[class*="masteriyo"][class*="thumb"],
+[class*="masteriyo"][class*="thumbnail"] {
+  background: linear-gradient(135deg, #7C3AED, #4F46E5) !important;
+}
+
+/* All text inside Masteriyo */
+[class*="masteriyo"] p,
+[class*="masteriyo"] span,
+[class*="masteriyo"] div {
+  color: #A8A4CC !important;
+}
+
+/* Course titles */
+[class*="masteriyo"][class*="title"],
+[class*="masteriyo"][class*="title"] a {
+  color: #E8E6FF !important;
+  font-weight: 700 !important;
+}
+
+[class*="masteriyo"][class*="title"] a:hover {
+  color: #A78BFA !important;
+}
+
+/* Prices */
+[class*="masteriyo"][class*="price"] .current-price,
+[class*="masteriyo"][class*="price"] span:not([class*="old"]):not([class*="original"]) {
+  color: #A78BFA !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+}
+
+[class*="masteriyo"][class*="price"] del,
+[class*="masteriyo"][class*="price"] .old-price {
+  color: #A8A4CC !important;
+}
+
+/* ALL Masteriyo Buttons */
+[class*="masteriyo"][class*="btn"],
+[class*="masteriyo"] button,
+[class*="masteriyo"] .button,
+[class*="masteriyo"][class*="enroll"],
+[class*="masteriyo"][class*="buy"] {
+  background: linear-gradient(135deg, #7C3AED, #4F46E5) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50px !important;
+  font-weight: 700 !important;
+  padding: 10px 24px !important;
+  box-shadow: 0 4px 20px rgba(124,58,237,0.35) !important;
+  transition: opacity 0.2s !important;
+}
+
+[class*="masteriyo"][class*="btn"]:hover,
+[class*="masteriyo"] button:hover,
+[class*="masteriyo"][class*="enroll"]:hover {
+  opacity: 0.85 !important;
+  transform: translateY(-1px) !important;
+}
+
+/* Masteriyo form inputs */
+[class*="masteriyo"] input[type="text"],
+[class*="masteriyo"] input[type="search"],
+[class*="masteriyo"] input[type="email"],
+[class*="masteriyo"] select {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.3) !important;
+  border-radius: 8px !important;
+  color: #E8E6FF !important;
+  padding: 10px 16px !important;
+}
+
+/* Category badges */
+[class*="masteriyo"][class*="categor"] a,
+[class*="masteriyo"][class*="badge"] {
+  background: rgba(124,58,237,0.15) !important;
+  color: #A78BFA !important;
+  border: 1px solid rgba(124,58,237,0.3) !important;
+  border-radius: 4px !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.1em !important;
+  text-transform: uppercase !important;
+  padding: 2px 8px !important;
+}
+
+/* Star ratings */
+[class*="masteriyo"][class*="star"],
+[class*="masteriyo"][class*="rating"] svg,
+[class*="masteriyo"][class*="rating"] i {
+  color: #A78BFA !important;
+  fill: #A78BFA !important;
+}
+
+/* Progress bars */
+[class*="masteriyo"][class*="progress"][class*="bar"],
+[class*="masteriyo"][class*="progress-bar"] {
+  background: #1A1A2E !important;
+  border-radius: 50px !important;
+}
+
+[class*="masteriyo"][class*="progress"][class*="fill"],
+[class*="masteriyo"][class*="progress-value"] {
+  background: linear-gradient(135deg, #7C3AED, #4F46E5) !important;
+}
+
+/* Curriculum sections */
+[class*="masteriyo"][class*="section"][class*="header"],
+[class*="masteriyo"][class*="curriculum"][class*="header"] {
+  background: #12121F !important;
+  color: #E8E6FF !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+}
+
+/* Quiz answers */
+[class*="masteriyo"][class*="answer"],
+[class*="masteriyo"][class*="choice"] {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+  border-radius: 8px !important;
+  color: #A8A4CC !important;
+  transition: all 0.2s !important;
+}
+
+[class*="masteriyo"][class*="answer"]:hover,
+[class*="masteriyo"][class*="answer"][class*="selected"],
+[class*="masteriyo"][class*="choice"]:hover {
+  border-color: #7C3AED !important;
+  color: #A78BFA !important;
+  background: rgba(124,58,237,0.08) !important;
+}
+
+/* Sidebar */
+[class*="masteriyo"][class*="sidebar"] {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+  border-radius: 16px !important;
+}
+
+/* Account nav */
+[class*="masteriyo"][class*="account"][class*="nav"] a,
+[class*="masteriyo"][class*="account"] nav a {
+  color: #A8A4CC !important;
+}
+
+[class*="masteriyo"][class*="account"][class*="nav"] a:hover,
+[class*="masteriyo"][class*="account"] nav a.active {
+  color: #A78BFA !important;
+  border-bottom: 2px solid #7C3AED !important;
+}
+
+/* Notices */
+[class*="masteriyo"][class*="notice"],
+[class*="masteriyo"][class*="alert"] {
+  background: #12121F !important;
+  border-left: 3px solid #7C3AED !important;
+  color: #E8E6FF !important;
+}
+
+/* Pagination */
+[class*="masteriyo"][class*="pagination"] a,
+[class*="masteriyo"][class*="pagination"] span {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+  color: #A8A4CC !important;
+  border-radius: 6px !important;
+}
+
+[class*="masteriyo"][class*="pagination"] a:hover,
+[class*="masteriyo"][class*="pagination"] span.current {
+  border-color: #7C3AED !important;
+  color: #A78BFA !important;
+}
+
+/* ── MASTERIYO CHECKOUT ── */
+.masteriyo-checkout-page label,
+.masteriyo-checkout-form label,
+[class*="masteriyo"] label {
+  color: #E8E6FF !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  display: block !important;
+  margin-bottom: 4px !important;
+}
+
+.masteriyo-checkout-form input,
+.masteriyo-checkout-page input[type="text"],
+.masteriyo-checkout-page input[type="email"] {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.3) !important;
+  color: #E8E6FF !important;
+  border-radius: 8px !important;
+}
+
+.masteriyo-checkout-page .masteriyo-order-summary,
+[class*="masteriyo"][class*="order"] {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+  border-radius: 16px !important;
+  color: #E8E6FF !important;
+}
+
+[class*="masteriyo"][class*="payment"] {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.2) !important;
+  border-radius: 16px !important;
+}
+
+.masteriyo-checkout-page .masteriyo-checkout-form h3,
+.masteriyo-checkout-page .masteriyo-checkout-form h2,
+[class*="masteriyo"][class*="checkout"] h3 {
+  color: #A78BFA !important;
+  font-weight: 700 !important;
+}
+
+.masteriyo-checkout-page input[type="checkbox"] {
+  accent-color: #7C3AED !important;
+}
+
+.masteriyo-checkout-page .masteriyo-checkout-form,
+.masteriyo-checkout-page form,
+.masteriyo-checkout-page .masteriyo-col-6,
+.masteriyo-checkout-page .masteriyo-col-12 {
+  background: #12121F !important;
+  border-radius: 16px !important;
+}
+
+/* ============================================
+   WOOCOMMERCE — DARK PURPLE
+   ============================================ */
+
+.woocommerce-page,
+.woocommerce {
+  background: #0A0A0F !important;
+  color: #E8E6FF !important;
+}
+
+.woocommerce .products .product a,
+.woocommerce .products .product {
+  color: #E8E6FF !important;
+}
+
+.woocommerce-cart table.cart,
+.woocommerce-checkout form .form-row {
+  background: #12121F !important;
+  color: #E8E6FF !important;
+}
+
+/* ============================================
+   FUNNELKIT — DARK PURPLE
+   ============================================ */
+
+.fluentform,
+.ff-el-group,
+.ff-message-box {
+  background: transparent !important;
+  color: #E8E6FF !important;
+}
+
+.ff-el-form-control,
+.fluentform input,
+.fluentform select,
+.fluentform textarea {
+  background: #12121F !important;
+  border: 1px solid rgba(124,58,237,0.3) !important;
+  border-radius: 8px !important;
+  color: #E8E6FF !important;
+  padding: 12px 16px !important;
+}
+
+.ff-el-form-control:focus {
+  border-color: #7C3AED !important;
+  box-shadow: 0 0 0 2px rgba(124,58,237,0.15) !important;
+}
+
+.fluentform .ff-btn-submit {
+  background: linear-gradient(135deg, #7C3AED, #4F46E5) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50px !important;
+  font-weight: 700 !important;
+  padding: 12px 32px !important;
+}
+
+.ff-el-form-label label {
+  color: #E8E6FF !important;
+  font-weight: 600 !important;
+}
